@@ -98,8 +98,8 @@ exports.buyBook = async ( req, res ) => {
             mode : "payment",
             payment_method_types : ["card", "upi"],
             line_items,
-            success_url : "http://localhost:5173/paymentSuccess",
-            cancel_url : "http://localhost:5173/paymentFailure"
+            success_url : "https://book-store-lyart-mu.vercel.app/paymentSuccess",
+            cancel_url : "https://book-store-lyart-mu.vercel.app/paymentFailure"
         })
 
         res.status(200).json(session);
